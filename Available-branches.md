@@ -28,4 +28,16 @@ Small changes to make adding and editing map popups easier to do.
 Link: [Map Popups](https://github.com/Jaizu/pokeemerald/tree/map_popups)
 
 
+## Pokémon DP/Pt summary screen
+
+Made in collab with Citrus Bolt, available in his repo.
+
+Support some configs like forgettable HMs and support for merrp icons branch.
+
+Link: [DP/Pt Summary Screen](https://github.com/citrusbolt/pokeemerald/tree/summary_screen)
+
+![image](https://github.com/Jaizu/pokeemerald/assets/18596778/9c1f5e7b-701b-406f-b88d-57e9f6df4622)
+
+
+
 Please give proper credit when using those branches, PRs and bug reports are welcome.
