@@ -13,7 +13,7 @@ Link: [Color variation](https://github.com/Jaizu/pokeemerald/tree/color_variatio
 Small changes to make adding and editing map popups easier to do.
 **This doesn't include all the Emerald ones, just 3 made as example.**
 
-Link: [MAP Popups](https://github.com/Jaizu/pokeemerald/tree/map_popups)
+Link: [Map Popups](https://github.com/Jaizu/pokeemerald/tree/map_popups)
 
 
 Please give proper credit when using those branches, PRs and bug reports are welcome.
