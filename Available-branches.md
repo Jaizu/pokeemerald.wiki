@@ -18,9 +18,8 @@ Add a color variation for Pokémon based in their PID.
 Link: [Color variation](https://github.com/Jaizu/pokeemerald/tree/color_variation)
 
 ## Better Map Popups
-TODO: Branch not uploaded/done yet!
 
-![image](https://github.com/Jaizu/pokeemerald/assets/18596778/9ef7f2b5-b752-41b2-b74c-25fd019d2f3e)
+![image](https://github.com/Jaizu/pokeemerald/assets/18596778/2fb1218d-5b63-42a4-837a-50b39a322c19)
 
 Small changes to make adding and editing map popups easier to do.
 
