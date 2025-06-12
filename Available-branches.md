@@ -38,6 +38,9 @@ Link: [DP/Pt Summary Screen](https://github.com/citrusbolt/pokeemerald/tree/summ
 
 ![image](https://github.com/Jaizu/pokeemerald/assets/18596778/9c1f5e7b-701b-406f-b88d-57e9f6df4622)
 
+## Anti-piracy screen
+![pokeemerald-0](https://github.com/user-attachments/assets/5e5b4591-6787-4cf3-8e42-d9e4f0183882)
 
+Link: [Anti-Piracy Screen](https://github.com/Jaizu/pokeemerald/tree/anti_piracy)
 
 Please give proper credit when using those branches, PRs and bug reports are welcome.
